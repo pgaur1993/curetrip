@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>CureTrip Admin</title>
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/admin/admin.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap wide header-inner">
+      <a class="logo" href="/admin/"><span class="logo-mark">+</span>CureTrip<span class="logo-tld">Admin</span></a>
+      <nav><a href="/" target="_blank" rel="noopener">View patient form ↗</a></nav>
+    </div>
+  </header>
+
+  <main class="wrap wide admin">
+    <section class="stats" id="stats"></section>
+
+    <div class="toolbar">
+      <input type="search" id="search" placeholder="Search name, email, phone, condition, city…" aria-label="Search patients" />
+      <select id="statusFilter" aria-label="Filter by status"><option value="">All statuses</option></select>
+      <select id="severityFilter" aria-label="Filter by severity">
+        <option value="">All severities</option><option>Mild</option><option>Moderate</option><option>Severe</option><option>Emergency</option>
+      </select>
+      <button class="btn ghost" id="refresh" type="button">Refresh</button>
+    </div>
+
+    <div class="layout">
+      <div class="table-card">
+        <table>
+          <thead>
+            <tr><th>Patient</th><th>Condition</th><th>Location</th><th>Severity</th><th>Status</th><th>Submitted</th></tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+        <p class="empty" id="empty" hidden>No patients match.</p>
+      </div>
+
+      <aside class="detail" id="detail" hidden>
+        <button class="close" id="closeDetail" type="button" aria-label="Close">×</button>
+        <div id="detailBody"></div>
+      </aside>
+    </div>
+  </main>
+
+  <script src="/admin/admin.js"></script>
+</body>
+</html>

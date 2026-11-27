@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CureTrip – Your Medical Journey, Simplified</title>
+  <meta name="description" content="Share your medical details securely with CureTrip and get matched with the right treatment." />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="announce">
+    <div class="wrap">✚ Free multidisciplinary case review · Personalised treatment pathway in 48–72 hours</div>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="/"><span class="logo-mark">+</span>CureTrip<span class="logo-tld">.com</span></a>
+      <nav><a href="#how">How it works</a><a href="#intake" class="nav-cta">Get started</a></nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap">
+      <h1>Your medical journey, simplified.</h1>
+      <p>Tell us about your health condition and treatment history. Our care team reviews every case and helps you find the right hospital and doctor.</p>
+      <ul class="trust">
+        <li>Encrypted storage</li>
+        <li>Reviewed by care experts</li>
+        <li>Takes about 5 minutes</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="how" id="how">
+    <div class="wrap">
+      <p class="eyebrow">How CureTrip works</p>
+      <h2 class="section-title">From diagnosis to recovery — one coordinated care continuum</h2>
+      <p class="section-lead">We turn your medical records into a clear, evidence-based plan, and connect you with the clinicians best placed to treat your condition.</p>
+
+      <ol class="how-steps">
+        <li class="how-card">
+          <span class="how-num">01</span>
+          <div class="how-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M9 3h6l1 2h3v16H5V5h3l1-2zm-1 8h8M8 15h8M8 19h5" /></svg>
+          </div>
+          <h3>Share your clinical profile</h3>
+          <p>Submit your medical history, presenting symptoms, diagnostic reports, imaging and prior interventions through our encrypted intake.</p>
+        </li>
+        <li class="how-card">
+          <span class="how-num">02</span>
+          <div class="how-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6" /><path d="M20 20l-4.5-4.5M11 8v6M8 11h6" /></svg>
+          </div>
+          <h3>Multidisciplinary case review</h3>
+          <p>Our medical panel performs a comprehensive clinical assessment — evaluating etiology, disease staging, comorbidities and the efficacy of past treatment.</p>
+        </li>
+        <li class="how-card">
+          <span class="how-num">03</span>
+          <div class="how-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V8l7-4 7 4v13M10 21v-5h4v5M12 8v4M10 10h4" /></svg>
+          </div>
+          <h3>Precision specialist matching</h3>
+          <p>We identify accredited centres of excellence and sub-specialists with proven clinical outcomes for your specific indication.</p>
+        </li>
+        <li class="how-card">
+          <span class="how-num">04</span>
+          <div class="how-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 18c3 0 3-6 6-6s3 6 6 6 3-8 4-12" /><circle cx="4" cy="18" r="1.5" /><circle cx="20" cy="6" r="1.5" /></svg>
+          </div>
+          <h3>Your personalised cure pathway</h3>
+          <p>Receive an end-to-end treatment roadmap — pre-procedural work-up, therapeutic intervention, cost estimate, rehabilitation and follow-up care.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="pathway">
+    <div class="wrap pathway-inner">
+      <div class="pathway-text">
+        <p class="eyebrow light">The CureTrip care pathway</p>
+        <h2>Every stage of your treatment, mapped out before you travel.</h2>
+        <p>No guesswork, no fragmented care. A dedicated care coordinator stays with you through each phase of the patient journey.</p>
+      </div>
+      <ol class="pathway-steps">
+        <li><strong>Diagnosis</strong><span>Clinical evaluation &amp; second opinion</span></li>
+        <li><strong>Consultation</strong><span>Tele-consult with your specialist</span></li>
+        <li><strong>Intervention</strong><span>Surgery or targeted therapy</span></li>
+        <li><strong>Recovery</strong><span>Post-operative care &amp; rehabilitation</span></li>
+        <li><strong>Follow-up</strong><span>Long-term monitoring &amp; continuity of care</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="pillars">
+    <div class="wrap pillars-grid">
+      <div class="pillar"><strong>Evidence-based</strong><span>Recommendations aligned with current clinical guidelines</span></div>
+      <div class="pillar"><strong>Second-opinion ready</strong><span>Independent review of your existing diagnosis</span></div>
+      <div class="pillar"><strong>Transparent costing</strong><span>Itemised treatment estimates, no hidden charges</span></div>
+      <div class="pillar"><strong>Confidential</strong><span>Encrypted records, shared only with your consent</span></div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap">
+      <h2>Begin your clinical intake</h2>
+      <p>Tell us about your condition below — the first step towards your personalised treatment pathway.</p>
+    </div>
+  </section>
+
+  <main id="intake" class="wrap">
+    <div class="card">
+      <ol class="stepper" id="stepper" aria-label="Form progress"></ol>
+
+      <form id="patientForm" novalidate>
+        <!-- 1. Basic info -->
+        <fieldset class="step" data-title="Basic info">
+          <legend>Basic information</legend>
+          <div class="grid">
+            <label class="span-2">Full name *<input name="basic.fullName" required autocomplete="name" /></label>
+            <label>Date of birth *<input type="date" name="basic.dateOfBirth" required /></label>
+            <label>Gender
+              <select name="basic.gender">
+                <option value="">Select</option><option>Female</option><option>Male</option><option>Other</option><option>Prefer not to say</option>
+              </select>
+            </label>
+            <label>Blood group
+              <select name="basic.bloodGroup">
+                <option value="">Select</option><option>A+</option><option>A-</option><option>B+</option><option>B-</option><option>AB+</option><option>AB-</option><option>O+</option><option>O-</option><option>Don't know</option>
+              </select>
+            </label>
+            <label>Nationality<input name="basic.nationality" autocomplete="country-name" /></label>
+          </div>
+        </fieldset>
+
+        <!-- 2. Contact -->
+        <fieldset class="step" data-title="Contact">
+          <legend>Contact information</legend>
+          <div class="grid">
+            <label>Email *<input type="email" name="contact.email" required autocomplete="email" /></label>
+            <label>Phone *<input type="tel" name="contact.phone" required autocomplete="tel" placeholder="+91 98765 43210" pattern="^\+?[\d\s\-()]{7,20}$" /></label>
+            <label>Alternate phone<input type="tel" name="contact.altPhone" /></label>
+            <label>Preferred contact method
+              <select name="contact.preferredContact">
+                <option>Phone</option><option>WhatsApp</option><option>Email</option>
+              </select>
+            </label>
+          </div>
+          <h3>Emergency contact</h3>
+          <div class="grid">
+            <label>Name<input name="contact.emergencyName" /></label>
+            <label>Relationship<input name="contact.emergencyRelation" /></label>
+            <label>Phone<input type="tel" name="contact.emergencyPhone" /></label>
+          </div>
+        </fieldset>
+
+        <!-- 3. Location -->
+        <fieldset class="step" data-title="Location">
+          <legend>Location</legend>
+          <div class="grid">
+            <label class="span-2">Address<input name="location.addressLine" autocomplete="street-address" /></label>
+            <label>City *<input name="location.city" required autocomplete="address-level2" /></label>
+            <label>State / Province<input name="location.state" autocomplete="address-level1" /></label>
+            <label>Country *<input name="location.country" required autocomplete="country-name" /></label>
+            <label>Postal code<input name="location.postalCode" autocomplete="postal-code" /></label>
+          </div>
+        </fieldset>
+
+        <!-- 4. Medical issue -->
+        <fieldset class="step" data-title="Medical issue">
+          <legend>Current medical issue</legend>
+          <div class="grid">
+            <label class="span-2">Condition / diagnosis *<input name="medical.condition" required placeholder="e.g. Knee osteoarthritis, Coronary artery disease" /></label>
+            <label class="span-2">Describe your symptoms<textarea name="medical.description" rows="4" placeholder="What are you experiencing? How does it affect daily life?"></textarea></label>
+            <label>Symptoms since<input type="month" name="medical.symptomsSince" /></label>
+            <label>Severity
+              <select name="medical.severity">
+                <option value="">Select</option><option>Mild</option><option>Moderate</option><option>Severe</option><option>Emergency</option>
+              </select>
+            </label>
+            <label>Diagnosed by (doctor / hospital)<input name="medical.diagnosedBy" /></label>
+            <label>Preferred treatment city / country<input name="medical.preferredDestination" /></label>
+            <label class="span-2">Current medications<textarea name="medical.currentMedications" rows="2"></textarea></label>
+            <label class="span-2">Allergies<input name="medical.allergies" placeholder="e.g. Penicillin, none known" /></label>
+          </div>
+        </fieldset>
+
+        <!-- 5. Treatment history -->
+        <fieldset class="step" data-title="History">
+          <legend>Treatment history</legend>
+          <p class="hint">Add any previous treatments, surgeries or hospital visits related to this or other conditions.</p>
+          <div id="historyList"></div>
+          <button type="button" class="btn ghost" id="addHistory">+ Add treatment</button>
+        </fieldset>
+
+        <!-- 6. Documents -->
+        <fieldset class="step" data-title="Documents">
+          <legend>Upload treatment documents</legend>
+          <p class="hint">Medical reports, prescriptions, scans, discharge summaries. PDF, JPG, PNG, WEBP, DOC, DOCX · up to 10 files · 10 MB each.</p>
+          <label class="dropzone" id="dropzone">
+            <input type="file" id="fileInput" multiple accept=".pdf,.jpg,.jpeg,.png,.webp,.doc,.docx" />
+            <span><strong>Click to choose files</strong> or drag them here</span>
+          </label>
+          <ul class="file-list" id="fileList"></ul>
+
+          <label class="check">
+            <input type="checkbox" name="consent" required />
+            <span>I consent to CureTrip securely storing my personal and medical information and sharing it with partner hospitals for the purpose of treatment planning. *</span>
+          </label>
+        </fieldset>
+
+        <p class="form-error" id="formError" role="alert" hidden></p>
+
+        <div class="actions">
+          <button type="button" class="btn ghost" id="prevBtn">Back</button>
+          <button type="button" class="btn primary" id="nextBtn">Next</button>
+          <button type="submit" class="btn primary" id="submitBtn">Submit securely</button>
+        </div>
+      </form>
+
+      <div class="success" id="success" hidden>
+        <div class="success-icon">✓</div>
+        <h2>Thank you! Your details are saved.</h2>
+        <p>Your CureTrip reference ID:</p>
+        <code id="refId"></code>
+        <p class="hint">Our care team will contact you within 24 hours.</p>
+        <button class="btn ghost" id="newForm" type="button">Submit another patient</button>
+      </div>
+    </div>
+  </main>
+
+  <template id="historyTpl">
+    <div class="history-item">
+      <div class="grid">
+        <label>Hospital / clinic<input data-f="hospital" /></label>
+        <label>Doctor<input data-f="doctor" /></label>
+        <label class="span-2">Treatment / procedure<input data-f="treatment" /></label>
+        <label>Date<input type="month" data-f="date" /></label>
+        <label>Outcome
+          <select data-f="outcome">
+            <option value="">Select</option><option>Improved</option><option>No change</option><option>Worsened</option><option>Ongoing</option>
+          </select>
+        </label>
+      </div>
+      <button type="button" class="link remove">Remove</button>
+    </div>
+  </template>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="disclaimer">CureTrip provides medical care coordination and does not replace the advice of your treating physician. In a medical emergency, contact your local emergency services immediately.</p>
+      © CureTrip.com · Your data is encrypted and stored securely.
+    </div>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
